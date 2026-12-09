@@ -2,8 +2,8 @@
 # UI/UX using html css javascript
 <!DOCTYPE html>
 <head>
-  <title>SRE Monitoring</title>
+  <title> SRE Monitoring </title>
 </head>
 <body>
-  <h1>Add your application</h1>
+  <h2>Add your application</h2>
 </body>
