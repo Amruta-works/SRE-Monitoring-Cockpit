@@ -5,4 +5,5 @@
   <title>SRE Monitoring</title>
 </head>
 <body>
+  <h1>Add your application</h1>
 </body>
