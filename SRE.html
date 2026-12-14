@@ -1,24 +1,60 @@
 <!DOCTYPE html>
 <html>
   <head>
+    <meta charset="UTF-8">
     <title> SRE Monitoring </title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <div>
-      <h3 style = "color: darkblue;">Uptime</h3>
+    <header>
+    <h1>SRE Monitoring Dashboard</h1>
+    <h2>System Health Overview</h2>
+    </header>
+    <nav>
+        <a href >Overview</a>
+        <a href >Metrics</a>
+        <a href >Services</a>
+        <a href >Alerts</a>
+    </nav>
+    <main>
+        <div>
+      <h2>Uptime</h2>
+      <p>99.9%</p>
     </div>
     <hr>
     <div>
-      <h3 style = "color: darkgreen;">Response Time</h3>
+      <h2>Response Time</h2>
+      <p>150 ms</p> 
     </div>
     <hr>
     <div>
-      <h3 style = "color: darkpink; ">CPU Usage</h3>
+      <h2>CPU Usage</h2>
+      <p>75%</p>
     </div>
     <hr>
     <div>
-      <h3 style = "color: darkyellow;">Memory Usage</h3>
+      <h2>Memory Usage</h2>
+      <p>50%</p>
     </div>
     <hr>
+    <section>
+      <h2>Service Status</h2>
+      <ul>
+        <li>Website Server - Online</li>
+        <li>Database Server - Online</li>
+        <li>API Server - Offline </li>
+        <li>Authentication Server - Online</li>
+      </ul>
+    </section>
+
+    <section>
+        <h2>Recent Alerts</h2>
+        <ul>
+            <li>High CPU usage detected</li>
+            <li>API Server Unavailable</li>
+            <li>Database Connection Restored</li>
+        </ul>
+    </section>
+    </main>
   </body>
 </html>
