@@ -1,60 +1,89 @@
+
 <!DOCTYPE html>
 <html>
   <head>
     <meta charset="UTF-8">
-    <title> SRE Monitoring </title>
+    <meta name="description" content="SRE Monitoring Dashboard">
+    <title>SRE Monitoring Dashboard</title>
     <link rel="stylesheet" href="style.css">
   </head>
-  <body>
-    <header>
-    <h1>SRE Monitoring Dashboard</h1>
-    <h2>System Health Overview</h2>
-    </header>
-    <nav>
-        <a href >Overview</a>
-        <a href >Metrics</a>
-        <a href >Services</a>
-        <a href >Alerts</a>
-    </nav>
-    <main>
-        <div>
-      <h2>Uptime</h2>
-      <p>99.9%</p>
-    </div>
-    <hr>
-    <div>
-      <h2>Response Time</h2>
-      <p>150 ms</p> 
-    </div>
-    <hr>
-    <div>
-      <h2>CPU Usage</h2>
-      <p>75%</p>
-    </div>
-    <hr>
-    <div>
-      <h2>Memory Usage</h2>
-      <p>50%</p>
-    </div>
-    <hr>
-    <section>
-      <h2>Service Status</h2>
-      <ul>
-        <li>Website Server - Online</li>
-        <li>Database Server - Online</li>
-        <li>API Server - Offline </li>
-        <li>Authentication Server - Online</li>
-      </ul>
-    </section>
 
-    <section>
-        <h2>Recent Alerts</h2>
+  <body>
+
+    <!-- Header -->
+    <header id="overview">
+      <h1>SRE Monitoring Dashboard</h1>
+      <h2>System Health Overview</h2>
+      <p>Monitor your system performance and reliability.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#metrics">Metrics</a>
+      <a href="#services">Services</a>
+      <a href="#alerts">Alerts</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Metrics -->
+      <section id="metrics">
+        <h2>Performance Metrics</h2>
+
+        <div>
+          <h3>Uptime</h3>
+          <p>99.9%</p>
+        </div>
+
+        <div>
+          <h3>Response Time</h3>
+          <p>150 ms</p>
+        </div>
+
+        <div>
+          <h3>CPU Usage</h3>
+          <p>75%</p>
+        </div>
+
+        <div>
+          <h3>Memory Usage</h3>
+          <p>50%</p>
+        </div>
+      </section>
+
+      <!-- Service Status -->
+      <section id="services">
+        <h2>Service Status</h2>
+
         <ul>
-            <li>High CPU usage detected</li>
-            <li>API Server Unavailable</li>
-            <li>Database Connection Restored</li>
+          <li>Website Server - Online</li>
+          <li>Database Server - Online</li>
+          <li>API Server - Offline</li>
+          <li>Authentication Server - Online</li>
         </ul>
-    </section>
+      </section>
+
+      <!-- Recent Alerts -->
+      <section id="alerts">
+        <h2>Recent Alerts</h2>
+
+        <ul>
+          <li>High CPU usage detected</li>
+          <li>API Server unavailable</li>
+          <li>Database connection restored</li>
+        </ul>
+      </section>
+
     </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>SRE Monitoring Dashboard</p>
+      <p>Last updated: 10:30 AM</p>
+      <p>Copyright 2026</p>
+    </footer>
+
   </body>
 </html>
