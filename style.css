@@ -36,3 +36,36 @@ nav a {
 #alerts {
     background-color: rgb(255, 0, 0);
 }
+.uppie {
+    background-color: rgb(171, 203, 214);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.respie {
+    background-color: rgb(171, 203, 214);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.cp {
+    background-color:rgb(171, 203, 214);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.memi {
+    background-color:rgb(171, 203, 214);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.container > div {
+    width: 45%;
+    box-sizing: border-box;
+}
