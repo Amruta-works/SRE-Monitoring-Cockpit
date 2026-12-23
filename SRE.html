@@ -10,50 +10,46 @@
 
   <body>
 
-    <!-- Header -->
     <header id="overview">
       <h1>SRE Monitoring Dashboard</h1>
       <h2>System Health Overview</h2>
       <p>Monitor your system performance and reliability.</p>
     </header>
 
-    <!-- Navigation -->
     <nav>
-      <a href="#overview">Overview</a>
-      <a href="#metrics">Metrics</a>
-      <a href="#services">Services</a>
-      <a href="#alerts">Alerts</a>
+      <a href="#overview" style="color: rgb(255, 255, 255);">Overview</a>
+      <a href="#metrics" style="color: rgb(255, 255, 255);">Metrics</a>
+      <a href="#services" style="color: rgb(255, 255, 255);">Services</a>
+      <a href="#alerts" style="color: rgb(255, 255, 255);">Alerts</a>
     </nav>
 
-    <!-- Main Content -->
     <main>
 
-      <!-- Metrics -->
       <section id="metrics">
         <h2>Performance Metrics</h2>
+        <div class="container">
+          <div class="uppie">
+            <h3>Uptime</h3>
+            <p>99.9%</p>
+          </div>
 
-        <div>
-          <h3>Uptime</h3>
-          <p>99.9%</p>
-        </div>
+          <div class="respie">
+            <h3>Response Time</h3>
+            <p>150 ms</p>
+          </div>
 
-        <div>
-          <h3>Response Time</h3>
-          <p>150 ms</p>
-        </div>
+          <div class="cp">
+            <h3>CPU Usage</h3>
+            <p>75%</p>
+          </div>
 
-        <div>
-          <h3>CPU Usage</h3>
-          <p>75%</p>
-        </div>
-
-        <div>
-          <h3>Memory Usage</h3>
-          <p>50%</p>
+          <div class="memi">
+            <h3>Memory Usage</h3>
+            <p>50%</p>
+          </div>
         </div>
       </section>
 
-      <!-- Service Status -->
       <section id="services">
         <h2>Service Status</h2>
 
@@ -65,7 +61,6 @@
         </ul>
       </section>
 
-      <!-- Recent Alerts -->
       <section id="alerts">
         <h2>Recent Alerts</h2>
 
@@ -78,7 +73,6 @@
 
     </main>
 
-    <!-- Footer -->
     <footer>
       <p>SRE Monitoring Dashboard</p>
       <p>Last updated: 10:30 AM</p>
