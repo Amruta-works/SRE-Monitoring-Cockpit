@@ -1,83 +1,114 @@
 
 <!DOCTYPE html>
 <html>
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="description" content="SRE Monitoring Dashboard">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SRE Monitoring Dashboard</title>
     <link rel="stylesheet" href="style.css">
-  </head>
+</head>
 
-  <body>
+<body>
 
-    <header id="overview">
-      <h1>SRE Monitoring Dashboard</h1>
-      <h2>System Health Overview</h2>
-      <p>Monitor your system performance and reliability.</p>
-    </header>
+   <header id="overview">
+    <div class="header-content">
+        <p class="welcome-text">SYSTEM MONITORING & ANALYTICS</p>
+
+        <h1>SRE Monitoring Dashboard</h1>
+
+        <h2>System Health Overview</h2>
+
+        <p class="header-description">
+            Monitor your system performance, track service availability
+            and stay updated with real-time alerts.
+        </p>
+    </div>
+</header>>
 
     <nav>
-      <a href="#overview" style="color: rgb(255, 255, 255);">Overview</a>
-      <a href="#metrics" style="color: rgb(255, 255, 255);">Metrics</a>
-      <a href="#services" style="color: rgb(255, 255, 255);">Services</a>
-      <a href="#alerts" style="color: rgb(255, 255, 255);">Alerts</a>
+        <a href="#overview">Overview</a>
+        <a href="#metrics">Metrics</a>
+        <a href="#services">Services</a>
+        <a href="#alerts">Alerts</a>
     </nav>
 
     <main>
 
-      <section id="metrics">
-        <h2>Performance Metrics</h2>
-        <div class="container">
-          <div class="uppie">
-            <h3>Uptime</h3>
-            <p>99.9%</p>
-          </div>
+        <section id="metrics">
+            <h2>Performance Metrics</h2>
 
-          <div class="respie">
-            <h3>Response Time</h3>
-            <p>150 ms</p>
-          </div>
+            <div class="container">
 
-          <div class="cp">
-            <h3>CPU Usage</h3>
-            <p>75%</p>
-          </div>
+                <div class="metric-card">
+                    <h3>Uptime</h3>
+                    <p class="value">99.9%</p>
+                    <p class="description">System availability</p>
+                </div>
 
-          <div class="memi">
-            <h3>Memory Usage</h3>
-            <p>50%</p>
-          </div>
-        </div>
-      </section>
+                <div class="metric-card">
+                    <h3>Response Time</h3>
+                    <p class="value">150 ms</p>
+                    <p class="description">Average response time</p>
+                </div>
 
-      <section id="services">
-        <h2>Service Status</h2>
+                <div class="metric-card">
+                    <h3>CPU Usage</h3>
+                    <p class="value">75%</p>
+                    <p class="description">Current CPU utilization</p>
+                </div>
 
-        <ul>
-          <li>Website Server - Online</li>
-          <li>Database Server - Online</li>
-          <li>API Server - Offline</li>
-          <li>Authentication Server - Online</li>
-        </ul>
-      </section>
+                <div class="metric-card">
+                    <h3>Memory Usage</h3>
+                    <p class="value">50%</p>
+                    <p class="description">Current memory utilization</p>
+                </div>
 
-      <section id="alerts">
-        <h2>Recent Alerts</h2>
+            </div>
+        </section>
 
-        <ul>
-          <li>High CPU usage detected</li>
-          <li>API Server unavailable</li>
-          <li>Database connection restored</li>
-        </ul>
-      </section>
+        <section id="services">
+            <h2>Service Status</h2>
+
+            <ul class="service-list">
+                <li>
+                    Website Server
+                    <span class="online">Online</span>
+                </li>
+
+                <li>
+                    Database Server
+                    <span class="online">Online</span>
+                </li>
+
+                <li>
+                    API Server
+                    <span class="offline">Offline</span>
+                </li>
+
+                <li>
+                    Authentication Server
+                    <span class="online">Online</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="alerts">
+            <h2>Recent Alerts</h2>
+
+            <ul class="alert-list">
+                <li>High CPU usage detected</li>
+                <li>API Server unavailable</li>
+                <li>Database connection restored</li>
+            </ul>
+        </section>
 
     </main>
 
     <footer>
-      <p>SRE Monitoring Dashboard</p>
-      <p>Last updated: 10:30 AM</p>
-      <p>Copyright 2026</p>
+        <p>SRE Monitoring Dashboard | Last updated: 10:30 AM</p>
+        <p>Copyright 2026</p>
     </footer>
 
-  </body>
+</body>
 </html>
