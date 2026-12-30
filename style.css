@@ -1,71 +1,200 @@
+
+/* General Page Styling */
 body {
-    font-family: Times New Roman;
-    margin: 20px;
-    background-color: rgb(255, 255, 255);
-}
-h1 {
-    color:rgb(15, 99, 129);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #EDF2F7;
+    color: #263746;
 }
 
+/* Header Section */
+header {
+    background: linear-gradient(to right, #172B3A, #24566B);
+    color: white;
+    padding: 55px 30px;
+    text-align: center;
+    border-bottom: 5px solid #55C2D1;
+}
+
+.header-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.welcome-text {
+    color: #55C2D1;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    color: white;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+header h2 {
+    color: #A9DCE5;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+.header-description {
+    color: #D6E5EC;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 18px;
+}
+
+/* Navigation Bar */
 nav {
-    background-color: #243B4A;
-    padding: 15px;
+    background-color: #172B3A;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 120px;
-    text-align: left;
+    font-size: 16px;
+    padding: 10px 25px;
+    border-radius: 6px;
 }
 
+nav a:hover {
+    background-color: #176B87;
+    color: white;
+}
+
+/* Main Content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Section Styling */
+section {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #176B87;
+    margin-top: 0;
+}
+
+/* Performance Metrics */
 #metrics {
-    background-color: rgb(90, 157, 182);
-    h2 {
-    color: rgb(0, 0, 0);
-    }
-    h3 {
-        color: rgb(0, 0, 0);
-    }
-
-}
-#services {
-    background-color: rgb(148, 103, 162);
+    background-color: transparent;
+    padding: 20px 0;
 }
 
-#alerts {
-    background-color: rgb(255, 0, 0);
-}
-.uppie {
-    background-color: rgb(171, 203, 214);
-    padding: 10px;
-    margin: 10px;
-    border-radius: 5px;
-}
-.respie {
-    background-color: rgb(171, 203, 214);
-    padding: 10px;
-    margin: 10px;
-    border-radius: 5px;
-}
-.cp {
-    background-color:rgb(171, 203, 214);
-    padding: 10px;
-    margin: 10px;
-    border-radius: 5px;
-}
-.memi {
-    background-color:rgb(171, 203, 214);
-    padding: 10px;
-    margin: 10px;
-    border-radius: 5px;
-}
 .container {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
+
 .container > div {
-    width: 45%;
+    background-color: white;
+    width: calc(50% - 10px);
     box-sizing: border-box;
+    padding: 25px;
+    margin: 0;
+    border-radius: 12px;
+    border: 1px solid #D5E1E8;
+    border-top: 5px solid #176B87;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.container > div:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.container h3 {
+    color: #526777;
+    font-size: 17px;
+}
+
+.container p {
+    color: #176B87;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Service Status */
+#services {
+    background-color: #ffffff;
+}
+
+#services h2 {
+    color: #62458A;
+}
+
+#services ul {
+    list-style: none;
+    padding: 0;
+}
+
+#services li {
+    background-color: rgb(189, 232, 234);
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 5px;
+    border-left: 5px solid #14aeb9;
+}
+
+
+/* Recent Alerts */
+#alerts {
+    background-color: white;
+}
+
+#alerts ul {
+    padding-left: 20px;
+}
+
+#alerts li {
+    background-color: #FFF6E5;
+    padding: 13px;
+    margin: 12px 0;
+    border-left: 5px solid #E5A000;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #172B3A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container > div {
+        width: 100%;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
 }
